@@ -33,7 +33,7 @@ export default function Hero() {
         }`}
       >
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
-          Building <span className="text-orange-400">Spaces</span> that Endure
+          Every wall <span className="text-orange-400">tells a</span> story
         </h1>
         <p className="mt-5 text-lg sm:text-xl text-neutral-200 max-w-2xl mx-auto">
           At <strong>VISHNIRMAN</strong>, we bring your architectural vision to
