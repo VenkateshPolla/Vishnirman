@@ -25,8 +25,8 @@ export default function Hero() {
         playsInline
         src="/videos/hero.mp4" // 👉 place your video in public/videos/hero.mp4
       />
-      {/* if no video, use an image instead
-      <img src="/images/hero.jpg" className="absolute inset-0 w-full h-full object-cover" alt="Construction site" /> */}
+      {
+      <img src="public/images/hero.jpg" className="absolute inset-0 w-full h-full object-cover" alt="Construction site" /> }
 
       {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/50" />

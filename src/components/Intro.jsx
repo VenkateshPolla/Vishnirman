@@ -36,7 +36,7 @@ export default function Intro() {
 
       {/* Logo */}
       <img
-        src="/images/logo.png"
+        src="public/images//logo.png"
         alt="Vishnirman Logo"
         className={`w-60 md:w-72 transition-transform duration-700 ${
           fadeOut ? "scale-110 opacity-0" : "scale-100 opacity-100"
