@@ -6,13 +6,9 @@ export default function Intro() {
   const [animateLines, setAnimateLines] = useState(false);
 
   useEffect(() => {
-    // Start line animation instantly
     setAnimateLines(true);
-
-    // Start fade-out after 2.2s, remove after 3.2s
     const timer1 = setTimeout(() => setFadeOut(true), 1500);
-    const timer2 = setTimeout(() => setVisible(false), 1500);
-
+    const timer2 = setTimeout(() => setVisible(false), 2200);
     return () => {
       clearTimeout(timer1);
       clearTimeout(timer2);
@@ -34,9 +30,9 @@ export default function Intro() {
         }`}
       ></div>
 
-      {/* Logo */}
+      {/* ✅ FIXED IMAGE PATH */}
       <img
-        src="public/images//logo.png"
+        src={`${import.meta.env.BASE_URL}images/logo.png`}
         alt="Vishnirman Logo"
         className={`w-60 md:w-72 transition-transform duration-700 ${
           fadeOut ? "scale-110 opacity-0" : "scale-100 opacity-100"

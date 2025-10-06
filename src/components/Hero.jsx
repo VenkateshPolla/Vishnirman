@@ -16,17 +16,12 @@ export default function Hero() {
       id="home"
       className="relative h-[90vh] w-full overflow-hidden flex items-center justify-center"
     >
-      {/* Background video or fallback image */}
-      <video
+      {/* Background image */}
+      <img
+        src="/images/hero2.jpg"
+        alt="Construction background"
         className="absolute inset-0 w-full h-full object-cover"
-        autoPlay
-        muted
-        loop
-        playsInline
-        src="/videos/hero.mp4" // 👉 place your video in public/videos/hero.mp4
       />
-      {
-      <img src="public/images/hero.jpg" className="absolute inset-0 w-full h-full object-cover" alt="Construction site" /> }
 
       {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/50" />
