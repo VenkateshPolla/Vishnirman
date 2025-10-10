@@ -12,7 +12,7 @@ import Footer from './components/Footer.jsx'
 
 export default function App() {
   return (
-    <div className="min-h-screen font-sans bg-white text-neutral-900">
+    <div className="p-8 text-2xl text-blue-600">
       <Intro />
       <Navbar />
       <main>

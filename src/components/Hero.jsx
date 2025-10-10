@@ -18,10 +18,11 @@ export default function Hero() {
     >
       {/* Background image */}
       <img
-        src="/images/hero2.jpg"
-        alt="Construction background"
-        className="absolute inset-0 w-full h-full object-cover"
+     src="/images/hero2.jpeg"
+     alt="Construction background"
+     className="absolute inset-0 w-full h-full object-cover"
       />
+
 
       {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/50" />

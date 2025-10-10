@@ -1,4 +1,5 @@
-export default {
+import WebsiteLogo from '../../public/images/logo.png';
 
-WebsiteLogo: require("../../public/images/logo.png"),
+export default {
+  WebsiteLogo,
 };
