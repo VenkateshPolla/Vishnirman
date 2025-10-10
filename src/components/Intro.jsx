@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import ImagePaths from "../constants/ImagePaths";
 
 export default function Intro() {
   const [visible, setVisible] = useState(true);
@@ -32,7 +33,7 @@ export default function Intro() {
 
       {/* ✅ FIXED IMAGE PATH */}
       <img
-        src={`${import.meta.env.BASE_URL}images/logo.png`}
+        src={ImagePaths.WebsiteLogo}
         alt="Vishnirman Logo"
         className={`w-60 md:w-72 transition-transform duration-700 ${
           fadeOut ? "scale-110 opacity-0" : "scale-100 opacity-100"

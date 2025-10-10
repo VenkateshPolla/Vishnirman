@@ -1,5 +1,5 @@
 import React from 'react'
-import Intro from './components/intro.jsx'
+import Intro from './components/Intro.jsx'
 import Navbar from './components/Navbar.jsx'
 import Materials from './components/Materials.jsx'
 import Hero from './components/Hero.jsx'
